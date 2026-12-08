@@ -14,7 +14,7 @@ Pin it to a full commit hash, so a page never changes under it:
 ```
 
 The two scripts can run in either order. In a chat widget it uses the app's colour variables on a transparent
-background, with 44 px at the top. Set `window.PRRP_OPTS={page:true}` for a stand-alone page with its own light
+background, with 44 px at the top and nothing else around it, so it sits flush in the chat. Set `window.PRRP_OPTS={page:true}` for a stand-alone page with its own light
 and dark colours.
 
 ## Data
