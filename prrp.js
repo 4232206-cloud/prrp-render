@@ -3,7 +3,7 @@
   Use (order of the two scripts does not matter):
     <div id="prrp"></div>
     <script>window.PRRP={...};window.renderPrrp&&renderPrrp()</script>
-    <script src="https://cdn.jsdelivr.net/gh/4232206-cloud/prrp-render@v1/prrp.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/4232206-cloud/prrp-render@<commit>/prrp.js"></script>
 
   renderPrrp(el?, data?, opts?)  el: element or id (default "prrp"); data (default window.PRRP);
   opts.page: true uses the page's own palette (light/dark) instead of the chat app's variables.

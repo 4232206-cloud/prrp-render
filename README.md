@@ -3,14 +3,14 @@
 One script, `prrp.js`, that draws the prrp progress report in its locked layout from a small data object.
 It holds no data: every number comes from the page that loads it.
 
-Pinned address: `https://cdn.jsdelivr.net/gh/4232206-cloud/prrp-render@v1/prrp.js`
+Pin it to a full commit hash, so a page never changes under it:
 
 ## Use
 
 ```html
 <div id="prrp"></div>
 <script>window.PRRP={ /* data */ };window.renderPrrp&&renderPrrp()</script>
-<script src="https://cdn.jsdelivr.net/gh/4232206-cloud/prrp-render@v1/prrp.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/4232206-cloud/prrp-render@<commit>/prrp.js"></script>
 ```
 
 The two scripts can run in either order. In a chat widget it uses the app's colour variables on a transparent
@@ -38,4 +38,4 @@ and dark colours.
 - `changes`: `[dot, name, tag, sentence]`, dot `lv` live, `mv` moving, `qd` queued.
 - An empty list keeps its heading with one row, "none right now". All text is escaped.
 
-`test.html` shows it with made-up data. A change to the look is a new tag (`v2`), so pages pinned to `v1` never move.
+`test.html` shows it with made-up data. A change to the look is a new commit; pages pinned to an older hash never move.
